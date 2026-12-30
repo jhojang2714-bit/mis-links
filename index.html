@@ -1,0 +1,189 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex">
+<title>Mis links</title>
+<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+<style>
+body{margin:0}[hidden]{display:none!important}
+:root{color-scheme:light dark;--bg:light-dark(#f4f1ec,#11131c);--ink:light-dark(#15182b,#f2f1ee);--mut:light-dark(#5b5f73,#a9adc0);--panel:light-dark(#fff,#1c1f2d);--line:light-dark(#e4dfd6,#30344a);--hero:light-dark(#2340d9,#1b2f9e);--act:light-dark(#2340d9,#9fb0ff)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{background:var(--bg);color:var(--ink);font:16px/1.4 Figtree,system-ui,sans-serif;overflow-x:clip}
+.band{padding-block:34px;padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+.in{max-width:1240px;margin:auto}
+.top{background:var(--hero);color:#fff;margin-top:calc(-1*env(safe-area-inset-top,0px));padding-top:calc(env(safe-area-inset-top,0px) + 30px)}
+h1{font-size:clamp(34px,5vw,50px);line-height:1.02;margin:0;font-weight:900;letter-spacing:-.03em}
+h2{font-size:26px;margin:0 0 16px;font-weight:900;letter-spacing:-.02em}
+h3{font-size:18px;margin:0;font-weight:800}
+.head{display:flex;flex-wrap:wrap;gap:14px 24px;align-items:center;justify-content:space-between}
+.bar{display:flex;flex-wrap:wrap;gap:10px;flex:1 1 380px;max-width:640px}
+input,select,button{font:inherit;font-size:16px;min-height:44px;border-radius:12px;border:1px solid var(--line);background:var(--panel);color:var(--ink);padding:8px 16px}
+button{cursor:pointer;font-weight:700}
+:focus-visible{outline:3px solid var(--act);outline-offset:2px}.top :focus-visible{outline-color:#ffcf3f}
+#q{flex:1 1 180px;background:#fff;color:#15182b;border:0}
+#add{background:#ffcf3f;color:#15182b;border:0}#edit{background:#ffffff26;color:#fff;border:0}#edit[aria-pressed=true]{background:#fff;color:#15182b}
+#day,#tools{display:grid;grid-template-columns:repeat(auto-fit,minmax(98px,1fr));gap:12px}#day{margin-top:22px}#sT{margin-bottom:34px}
+#tools .tile a{background:var(--panel);color:var(--ink)}#day .tile,#tools .tile{max-width:180px}
+.tile{display:flex;flex-direction:column;gap:6px}
+.tile a{display:flex;flex-direction:column;align-items:center;gap:10px;padding:16px 5px 14px;font-size:15px;border-radius:20px;background:#fff;color:#15182b;text-decoration:none;font-weight:700;text-align:center;flex:1;transition:transform .15s}
+.tile i{width:54px;height:54px;border-radius:16px;display:grid;place-items:center;color:#fff}
+.tile svg{width:28px;height:28px}
+#tabs{display:flex;gap:8px;margin-top:22px}#tabs button{border:0;border-radius:99px;background:#ffffff26;color:#fff;padding:8px 22px}#tabs button[aria-pressed=true]{background:#fff;color:#15182b}
+#ser{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,280px),1fr));gap:16px;align-items:start}
+.card{border-radius:22px;padding:18px;color:var(--ci);background:var(--c)}
+.card .go{display:block;color:inherit;text-decoration:none;padding:4px 2px 16px}
+.card .go b{display:block;font-size:25px;line-height:1.1;font-weight:900;letter-spacing:-.02em;overflow-wrap:anywhere}
+.card .go span{display:inline-block;margin-top:14px;background:var(--ci);color:var(--c);font-weight:800;border-radius:99px;padding:9px 16px}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chip{display:inline-flex;align-items:center;min-height:44px;padding:0 14px;border-radius:12px;background:var(--cs);color:inherit;text-decoration:none;font-weight:700;border:0;font-size:15px}
+details summary{cursor:pointer;font-weight:700;min-height:44px;display:flex;align-items:center;margin-top:6px;list-style:none;text-decoration:underline;text-underline-offset:3px}
+summary::-webkit-details-marker{display:none}
+details p{margin:6px 0;font-weight:700;font-size:14px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,280px),1fr));gap:16px;align-items:start}
+.box{background:var(--panel);border-radius:22px;padding:18px 18px 10px}
+.box h3{display:flex;gap:10px;align-items:center;margin-bottom:8px}.box h3::before{content:"";width:14px;height:14px;border-radius:5px;background:var(--c)}
+.row{display:flex;gap:8px;align-items:center}
+.row a{flex:1;color:inherit;text-decoration:none;font-weight:600;padding:11px 12px;margin-inline:-12px;border-radius:12px;min-height:44px;overflow-wrap:anywhere}
+.ed{font-size:14px;padding:4px 12px}
+.card .ed{margin-top:12px;background:var(--cs);color:inherit;border:0}
+@media(hover:hover){.tile a:hover{transform:translateY(-4px)}.row a:hover{background:var(--bg)}.chip:hover,.card .go:hover span{filter:brightness(1.12)}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+#ser2{margin-bottom:16px}
+#msg{margin:0 0 18px;color:var(--mut)}#msg:empty{display:none}
+dialog{border:0;border-radius:22px;background:var(--panel);color:var(--ink);padding:24px;width:min(460px,calc(100vw - 32px))}dialog::backdrop{background:#0009}
+label{display:block;font-weight:700;margin-top:14px}label input,label select{display:block;width:100%;margin-top:5px;font-weight:500;background:var(--bg)}
+.act{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}#save{background:#2340d9;color:#fff;border:0}#del{margin-left:auto}
+#err{color:light-dark(#c2261b,#ff9c90);margin:12px 0 0;font-weight:700}
+</style>
+</head>
+<body>
+<header class="band top"><div class="in"><div class="head"><h1>Mis links</h1>
+<div class="bar"><input id="q" type="search" placeholder="Buscar link o mes" aria-label="Buscar link o mes"><button id="add" hidden>Agregar link</button><button id="edit" aria-pressed="false" hidden>Editar</button></div></div>
+<div id="tabs" role="group" aria-label="Hojas"><button id="tP" aria-pressed="true">Principales</button><button id="tF" aria-pressed="false">Favoritos</button></div>
+<div id="day"></div></div></header>
+<main>
+<div class="band"><div class="in"><p id="msg" role="status">Cargando tus links…</p>
+<div id="sT" hidden><h2>Herramientas</h2><div id="tools"></div></div>
+<div id="sS" hidden><h2>Archivos del mes</h2><div id="ser"></div></div></div></div>
+<div class="band" id="sG" style="padding-top:0" hidden><div class="in"><h2>Lo que más uso</h2><div class="grid" id="gs"></div></div></div>
+<div class="band" id="less" style="padding-top:0" hidden><div class="in"><h2>Favoritos</h2><div class="grid" id="ser2"></div><div class="grid" id="gs2"></div></div></div>
+<div class="band" id="foot" style="padding-top:0"><div class="in"><div class="bar"><button id="load">Cargar mis links</button><button id="save2">Descargar copia</button><input id="file" type="file" accept=".json,application/json" aria-label="Archivo de links" hidden></div>
+<p id="note" style="color:var(--mut);max-width:62ch">Tus links se guardan solo en este navegador. Para pasarlos a otro equipo, descarga una copia y cárgala allá.</p></div></div>
+</main>
+<dialog id="dlg" aria-labelledby="dt"><form id="f"><h2 id="dt">Agregar link</h2>
+<label id="uL">Link<input id="u" inputmode="url" autocomplete="off" placeholder="https://"></label>
+<label id="gL">Grupo<select id="g"></select></label>
+<label id="nL">Nombre<input id="n" maxlength="80" autocomplete="off"></label>
+<label id="ngL">Nombre del grupo nuevo<input id="ng" maxlength="40" autocomplete="off"></label>
+<label id="mL">Mes<input id="m" type="month" placeholder="2027-01"></label>
+<label id="tL">Hoja<select id="t"><option value="mas">Principales, lo uso normalmente</option><option value="menos">Favoritos, no tan seguido</option></select></label>
+<p id="err" role="alert" hidden></p>
+<div class="act"><button id="save">Guardar</button><button type="button" id="can">Cancelar</button><button type="button" id="del" hidden>Borrar</button></div></form></dialog>
+<script>
+{
+const $=i=>document.getElementById(i),DAY='Todos los días',TOOL='Herramientas';
+const MES=['Enero','Febrero','Marzo','Abril','Mayo','Junio','Julio','Agosto','Septiembre','Octubre','Noviembre','Diciembre'];
+const ORD=[];
+const PAL=[['#ff6b4a','#2a0d06','#ffffff59'],['#ffcf3f','#2b2100','#ffffff80'],['#0b7d8c','#ffffff','#ffffff2e'],['#c7348b','#ffffff','#ffffff2e'],['#5aa9ff','#04203f','#ffffff66'],['#2b2f4a','#ffffff','#ffffff26']];
+const P={mic:'M9 4h6v9H9zM5 11a7 7 0 0 0 14 0M12 18v3',card:'M3 6h18v12H3zM3 10h18M7 15h4',mail:'M3 6h18v12H3zM3 7l9 7 9-7',chat:'M4 4h16v12H10l-5 4v-4H4zM8 9h8M8 12h5',cal:'M4 6h16v14H4zM4 10h16M8 3v4M16 3v4M8 14h3',cloud:'M7 18a4 4 0 0 1 0-8 5.5 5.5 0 0 1 10.5-1A4.5 4.5 0 0 1 17 18z',video:'M3 7h12v10H3zM15 11l6-3v8l-6-3',bot:'M5 9h14v10H5zM12 9V5M9 13v2M15 13v2',phone:'M6 3h4l2 5-3 2a10 10 0 0 0 5 5l2-3 5 2v4c0 2-2 3-4 3C10 20 4 13 3 7c0-2 1-4 3-4z',folder:'M3 6h7l2 3h9v10H3z',link:'M10 14l4-4M9 8l3-3a4 4 0 0 1 6 6l-3 3M15 16l-3 3a4 4 0 0 1-6-6l3-3'};
+const ICO=[[/mail\.google/,'mail','#d93a2b'],[/chat\.google/,'chat','#0b7d8c'],[/calendar\.google/,'cal','#2340d9'],[/meet\.google|zoom/,'video','#c25a00'],[/drive\.google/,'folder','#a87300'],[/whatsapp/,'chat','#16803c'],[/./,'link','#5b5f73']];
+let L=null,SR=null,col,sc,ed=false,cur=null,sure=false,tab='P';
+const el=(t,c,x)=>{const e=document.createElement(t);if(c)e.className=c;if(x!=null)e.textContent=x;return e};
+const norm=s=>String(s||'').normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase();
+const okUrl=u=>/^https:\/\//i.test(u);
+const lk=(c,x,u)=>{const a=el('a',c,x);if(okUrl(u))a.href=u;a.target='_blank';a.rel='noopener';return a};
+const mon=(m,y)=>{const[a,b]=String(m).split('-');return (MES[b-1]||m)+(y?' '+a:'')};
+const btn=(x,f,lab)=>{const b=el('button','ed',x);if(lab)b.setAttribute('aria-label',lab);b.onclick=f;return b};
+const groups=()=>[...new Set([...ORD,...L.map(l=>l.group)])].filter(g=>g!==DAY&&g!==TOOL);
+const paint=(e,i)=>{const p=PAL[i%PAL.length];e.style.setProperty('--c',p[0]);e.style.setProperty('--ci',p[1]);e.style.setProperty('--cs',p[2]);return e};
+function tile(l){const d=el('div','tile'),a=lk('','',l.url),k=l.icon&&Object.hasOwn(P,l.icon)?[0,l.icon,String(l.color||'#5b5f73')]:ICO.find(x=>x[0].test(l.url)),i=el('i');
+  i.style.background=k[2];i.innerHTML='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="'+P[k[1]]+'"/></svg>';
+  a.append(i,el('span','',l.name));d.append(a);if(ed)d.append(btn('Editar',()=>open({l}),'Editar '+l.name));return d}
+function box(g,ls){const s=paint(el('section','box'),groups().indexOf(g));s.append(el('h3','',g),...ls.map(l=>{const r=el('div','row');r.append(lk('',l.name,l.url));if(ed)r.append(btn('Editar',()=>open({l}),'Editar '+l.name));return r}));return s}
+function card(s,i,q){
+  const it=[...s.items].sort((a,b)=>!a.m?-1:!b.m?1:b.m.localeCompare(a.m)),c=paint(el('section','card'),i),now=it[0];
+  if(now){const a=lk('go','',now.url);a.append(el('b','',s.name),el('span','',now.m?'Abrir '+mon(now.m,1):'Abrir mes en curso'));c.append(a)}else c.append(el('b','',s.name));
+  const chip=(x,y)=>ed?Object.assign(el('button','chip',mon(x.m,y)+' ✎'),{onclick:()=>open({s,x})}):lk('chip',mon(x.m,y),x.url);
+  const nq=norm(q),hit=nq&&!norm(s.name).includes(nq)?it.slice(1).filter(x=>norm(mon(x.m,1)).includes(nq)):null;
+  const rest=it.slice(1),wrap=(a,y)=>{const d=el('div','chips');d.append(...a.map(x=>chip(x,y)));return d};
+  if(hit)c.append(wrap(hit,1));
+  else if(rest.length){const n=rest.length>4?3:4;c.append(wrap(rest.slice(0,n),0));const old=rest.slice(n);
+    if(old.length){const d=el('details');d.open=ed||opened.has(s.id);d.ontoggle=()=>{if(ed)return;d.open?opened.add(s.id):opened.delete(s.id)};
+      d.append(el('summary','','Ver '+old.length+' meses más'));
+      for(const y of [...new Set(old.map(x=>x.m.slice(0,4)))])d.append(el('p','',y),wrap(old.filter(x=>x.m.startsWith(y)),0));c.append(d)}}
+  if(ed){const w=el('div','chips');if(now)w.append(btn('Editar actual',()=>open({s,x:now}),'Editar el actual de '+s.name));w.append(btn('Agregar mes',()=>open({s}),'Agregar mes a '+s.name),btn(s.tier==='menos'?'Pasar a Principales':'Pasar a Favoritos',async()=>{try{await sc.doc(s.id).update({tier:s.tier==='menos'?'mas':'menos'})}catch{$('msg').textContent='No se pudo guardar el cambio. Inténtalo otra vez.'}}));c.append(w)}
+  return c}
+const opened=new Set();
+function draw(){
+  if(!L||!SR)return;
+  const q=$('q').value.trim(),nq=norm(q),m=L.filter(l=>norm(l.name+' '+l.group).includes(nq));
+  const sr=SR.filter(s=>norm(s.name).includes(nq)||s.items.some(x=>x.m&&norm(mon(x.m,1)).includes(nq)));
+  $('day').replaceChildren(...m.filter(l=>l.group===DAY).map(tile));
+  $('tools').replaceChildren(...m.filter(l=>l.group===TOOL).map(tile));
+  const idx=s=>SR.indexOf(s);
+  $('ser').replaceChildren(...sr.filter(s=>s.tier!=='menos').map(s=>card(s,idx(s),q)));
+  $('ser2').replaceChildren(...sr.filter(s=>s.tier==='menos').map(s=>card(s,idx(s),q)));
+  for(const[id,t]of[['gs',0],['gs2',1]])$(id).replaceChildren(...groups().map(g=>{const x=m.filter(l=>l.group===g&&(l.tier==='menos')==t);return x.length?box(g,x):null}).filter(Boolean));
+  const f=tab==='F'&&!q,pr=tab==='P'||q;$('day').hidden=f;$('sT').hidden=f||!$('tools').childElementCount;$('sS').hidden=!pr||!$('ser').childElementCount;$('sG').hidden=!pr||!$('gs').childElementCount;$('less').hidden=!(tab==='F'||q)||!$('gs2').childElementCount&&!$('ser2').childElementCount;
+  $('tP').setAttribute('aria-pressed',tab==='P');$('tF').setAttribute('aria-pressed',tab==='F');
+  $('msg').textContent=!L.length&&!SR.length?'Todavía no hay links. Usa "Agregar link" para poner el primero.':!m.length&&!sr.length?'Ningún link coincide con esa búsqueda.':f&&$('less').hidden?'Aquí van los links que usas de vez en cuando. Al agregar uno, elige la hoja Favoritos.':''}
+function kind(){const g=$('g').value,ser=g.startsWith('s:')||g==='*';
+  $('nL').hidden=g.startsWith('s:');$('ngL').hidden=g!=='+';$('mL').hidden=!ser;$('tL').hidden=ser||g===DAY||g===TOOL;
+  $('nL').firstChild.data=g==='*'?'Nombre del archivo':'Nombre'}
+function open(c){
+  cur=c||{};sure=false;const{l,s,x}=cur;
+  $('dt').textContent=l||x?'Editar link':s?'Agregar mes a '+s.name:'Agregar link';
+  const a=document.createElement('optgroup');a.label='Archivos por mes';a.append(...SR.map(v=>new Option(v.name,'s:'+v.id)),new Option('Archivo por mes nuevo…','*'));
+  $('g').replaceChildren(new Option(DAY,DAY),new Option(TOOL,TOOL),...groups().map(g=>new Option(g,g)),new Option('Grupo nuevo…','+'));if(!l)$('g').append(a);
+  $('g').value=l?l.group:s?'s:'+s.id:groups()[0];$('gL').hidden=!!s;
+  $('u').value=l?l.url:x?x.url:'';$('n').value=l?l.name:'';$('ng').value='';$('t').value=(l?l.tier==='menos':tab==='F')?'menos':'mas';
+  const d=new Date();$('m').value=x?x.m:d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0');
+  $('err').hidden=true;$('del').hidden=!l&&!x;$('del').textContent='Borrar';$('save').disabled=false;kind();
+  if(x&&!x.m)$('mL').hidden=true;$('dlg').showModal()}
+const fail=t=>{$('err').textContent=t;$('err').hidden=false;$('save').disabled=false};
+const nid=()=>'l'+Date.now().toString(36)+Math.random().toString(36).slice(2,7);
+for(const[i,t]of[['tP','P'],['tF','F']])$(i).onclick=()=>{tab=t;try{history.replaceState(null,'',t==='F'?'#favoritos':'#principales')}catch{}draw()};
+$('g').onchange=kind;$('q').oninput=draw;$('add').onclick=()=>open();$('can').onclick=()=>$('dlg').close();
+$('edit').onclick=()=>{ed=!ed;$('edit').setAttribute('aria-pressed',ed);$('edit').textContent=ed?'Listo':'Editar';draw()};
+$('f').onsubmit=async e=>{e.preventDefault();
+  let u=$('u').value.trim();if(!u)return fail('Pega el link.');if(!/^[a-z]+:\/\//i.test(u))u='https://'+u;
+  try{new URL(u)}catch{return fail('Ese link no parece válido. Cópialo completo de la barra del navegador.')}
+  if(!okUrl(u))return fail('El link debe empezar por https://');
+  const g=$('g').value,n=$('n').value.trim(),m=$('m').value,{l,s,x}=cur;let job;
+  if(g.startsWith('s:')||g==='*'){
+    const live=x&&!x.m;if(!live&&!/^\d{4}-(0[1-9]|1[0-2])$/.test(m))return fail('Elige el mes. Por ejemplo, 2027-01.');
+    const mm=live?'':m;
+    if(g==='*'){if(!n)return fail('Escribe el nombre del archivo.');job=()=>sc.doc(nid()).set({name:n,order:Date.now(),tier:tab==='F'?'menos':'mas',items:[{m:mm,url:u}]})}
+    else{const t=SR.find(v=>v.id===g.slice(2));if(!t)return fail('Ese archivo ya no existe.');
+      const keep=t.items.filter(i=>!(x&&i.m===x.m));if(keep.some(i=>i.m===mm))return fail('Ese mes ya tiene un link. Edítalo o bórralo primero.');
+      job=()=>sc.doc(t.id).update({items:[...keep,{m:mm,url:u}]})}
+  }else{const group=g==='+'?$('ng').value.trim():g;if(!group)return fail('Escribe el nombre del grupo nuevo.');if(!n)return fail('Escribe un nombre.');
+    job=()=>col.doc(l?l.id:nid()).set({icon:l&&l.icon,color:l&&l.color,name:n,url:u,group,order:l?l.order:Date.now(),tier:group===DAY||group===TOOL?'mas':$('t').value})}
+  $('save').disabled=true;try{await job();$('dlg').close()}catch{fail('No se pudo guardar. Inténtalo otra vez.')}};
+$('del').onclick=async()=>{if(!sure){sure=true;$('del').textContent='Sí, borrar';return}
+  const{l,s,x}=cur;try{if(l)await col.doc(l.id).delete();else{const k=SR.find(v=>v.id===s.id).items.filter(i=>i.m!==x.m);k.length?await sc.doc(s.id).update({items:k}):await sc.doc(s.id).delete()}$('dlg').close()}catch{fail('No se pudo borrar. Inténtalo otra vez.')}};
+const KEY='mis-links',subs={};
+const read=()=>{try{const d=JSON.parse(localStorage.getItem(KEY));if(d&&d.links&&d.series)return d}catch{}return{links:{},series:{}}};
+const write=d=>{localStorage.setItem(KEY,JSON.stringify(d));for(const n in subs)emit(n)};
+const emit=n=>subs[n](Object.entries(read()[n]).map(([id,d])=>({...d,id})).sort((a,b)=>(a.order||0)-(b.order||0)));
+const coll=n=>({doc:id=>({set:async v=>{const d=read();d[n][id]=v;write(d)},update:async v=>{const d=read();d[n][id]={...d[n][id],...v};write(d)},delete:async()=>{const d=read();delete d[n][id];write(d)}})});
+col=coll('links');sc=coll('series');
+const ready=()=>{if(L&&SR){$('add').hidden=$('edit').hidden=false;draw();if(!L.length&&!SR.length)$('msg').textContent='Para empezar, usa "Cargar mis links" y elige tu archivo links.json.'}};
+subs.links=r=>{L=r;ready()};subs.series=r=>{SR=r.map(x=>({...x,items:Array.isArray(x.items)?x.items:[]}));ready()};
+emit('links');emit('series');
+addEventListener('storage',()=>{emit('links');emit('series')});
+$('load').onclick=()=>$('file').click();
+$('file').onchange=async()=>{const f=$('file').files[0];if(!f)return;
+  try{const d=JSON.parse(await f.text()),o=x=>x&&typeof x==='object'&&!Array.isArray(x);if(!o(d.links)||!o(d.series))throw 0;
+    if(L.length+SR.length&&!confirm('Esto reemplaza los links que tienes en este navegador. ¿Continuar?')){$('file').value='';return}
+    write({links:d.links,series:d.series});$('note').textContent='Listo, tus links quedaron cargados en este navegador.'}
+  catch{$('note').textContent='No pude leer ese archivo. Debe ser el links.json de tu respaldo.'}$('file').value=''};
+$('save2').onclick=()=>{const a=document.createElement('a'),u=URL.createObjectURL(new Blob([JSON.stringify(read(),null,2)],{type:'application/json'}));a.href=u;a.download='links.json';a.click();setTimeout(()=>URL.revokeObjectURL(u),5000)};
+}
+</script>
+
+</body>
+</html>
